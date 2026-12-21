@@ -7,7 +7,7 @@ name = "phenocompass"
 version = "0.1.0"
 description = "Multimodal deep learning framework for phenotypic virtual screening at billion-compound scale"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "Genentech Non-Commercial Software License Version 1.0"}
 requires-python = ">=3.8"
 authors = [
     {name = "Alexander P. Wu", email = "wu.alexander@gene.com"},
@@ -23,7 +23,7 @@ keywords = [
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Science/Research",
-    "License :: OSI Approved :: MIT License",
+    "License :: Other/Proprietary License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.8",
     "Programming Language :: Python :: 3.9",
