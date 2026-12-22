@@ -72,17 +72,5 @@ See `pyproject.toml` for the complete list of dependencies.
 
 ## License
 
-Copyright Genentech, Inc., 2026.
-
-PhenoCompass is licensed under the **Genentech Non-Commercial Software License
-Version 1.0** (see [`LICENSE`](LICENSE)). This license reuses most of the text of
-the Apache License, Version 2.0, but restricts use to non-commercial purposes.
-"Commercial Use" as defined in the license includes use of the software in the
-discovery, research, or development of diagnostic, prognostic, prophylactic, or
-therapeutic treatments. For commercial licensing inquiries, please contact
-Genentech.
-
-Data and model weights deposited on Zenodo are distributed under the license
-stated on the Zenodo record.
-
-Note: release v0.1.0 of this repository was distributed under the MIT License.
+This codebase is licensed under the Genentech Non-Commercial Software License Version 1.0.
+For more information, please see the attached LICENSE file.
